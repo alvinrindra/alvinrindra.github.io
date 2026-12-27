@@ -103,7 +103,7 @@ define([
 
 
                 { data: { id: 'cloud', name: "Cloud", parent: "tech_stack" } },
-                { data: { id: 'aws', name: "AWS", parent: 'cloud', image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Amazon_Web_Services_Logo.svg/200px-Amazon_Web_Services_Logo.svg.png" } },
+                { data: { id: 'aws', name: "AWS", parent: 'cloud', image: "https://alvinrindra.github.io/assets/images/data_science/aws.png" } },
                 { data: { id: "gcp", name: "GCP", parent: 'cloud', image: "https://alvinrindra.github.io/assets/images/data_science/gcp.png"  } },
                 { data: { id: "azure", name: "Azure", parent: 'cloud', image: "https://alvinrindra.github.io/assets/images/data_science/azure.png"  } },
 
@@ -193,7 +193,7 @@ define([
                 { data: { id: "numpy", name: "numpy", parent: 'tools', image: "https://alvinrindra.github.io/assets/images/machine_learning/numpy.png" } },
                 { data: { id: "flask", name: "Flask", parent: 'tools', image: "https://alvinrindra.github.io/assets/images/data_science/flask.png" } },
                 { data: { id: "pytorch", name: "PyTorch", parent: 'tools', image: "https://alvinrindra.github.io/assets/images/data_science/pytorch.png" } },
-                { data: { id: "mlflow", name: "MLFlow", parent: 'tools', image: "https://alvinrindra.github.io/assets/images/data_science/mlflow.png" } },
+                { data: { id: "mlflow", name: "MLflow", parent: 'tools', image: "https://alvinrindra.github.io/assets/images/data_science/mlflow.png" } },
                 // { data: { id: "pandas", name: "pandas", parent: 'tools'} },
 
                 { data: { id: "unsupervised_learning", name: "Unsupervised Learning", parent: 'machine_learning'  } },
@@ -211,10 +211,10 @@ define([
                 { data: { id: 'spacy', name: "SpaCy", parent: 'nlp' } },
                 { data: { id: 'ctakes', name: "cTakes", parent: 'nlp', image: "https://alvinrindra.github.io/assets/images/programming/ctakes.png" } },
 
-                { data: { id: "genai", name: "GenAI/LLMOPS", parent: 'machine_learning'  } },
+                { data: { id: "genai", name: "AgenticAI/LLMOPS", parent: 'machine_learning'  } },
                 { data: { id: 'llm', name: "LLM", parent: 'genai'} },
-                { data: { id: 'openai', name: "OpenAI-GPT4", parent: 'llm', image: "https://alvinrindra.github.io/assets/images/genai/openai.png" } },
-                { data: { id: 'meta', name: "Meta-LLama3", parent: 'llm', image: "https://alvinrindra.github.io/assets/images/genai/meta.png" } },
+                { data: { id: 'openai', name: "OpenAI-GPT", parent: 'llm', image: "https://alvinrindra.github.io/assets/images/genai/openai.png" } },
+                { data: { id: 'meta', name: "Meta-LLama", parent: 'llm', image: "https://alvinrindra.github.io/assets/images/genai/meta.png" } },
                 { data: { id: 'vectorstore', name: "Vectorstore", parent: 'genai' } },
                 { data: { id: 'elasticvect', name: "Elasticsearch", parent: 'vectorstore', image: "https://alvinrindra.github.io/assets/images/genai/elastic.png" } },
                 { data: { id: 'milvus', name: "Milvus", parent: 'vectorstore', image: "https://alvinrindra.github.io/assets/images/genai/milvus.png" } },
@@ -223,11 +223,11 @@ define([
                 { data: { id: 'langchain', name: "Langchain", parent: 'frameworks', image: "https://alvinrindra.github.io/assets/images/genai/langchain.png" } },
                 { data: { id: 'haystack', name: "Haystack", parent: 'frameworks', image: "https://alvinrindra.github.io/assets/images/genai/haystack.png" } },
                 { data: { id: 'databricks', name: "Databricks", parent: 'frameworks', image: "https://alvinrindra.github.io/assets/images/genai/databricks.png" } },
-                { data: { id: 'dep_mon', name: "LLM Evaluation", parent: 'genai' } },
-                { data: { id: 'mlflow_2', name: "MLFlow", parent: 'dep_mon', image: "https://alvinrindra.github.io/assets/images/data_science/mlflow.png" } },
+                { data: { id: 'dep_mon', name: "LLM Tracing & Eval", parent: 'genai' } },
+                { data: { id: 'mlflow_2', name: "MLflow", parent: 'dep_mon', image: "https://alvinrindra.github.io/assets/images/data_science/mlflow.png" } },
                 { data: { id: 'mosaic', name: "MosaicAI", parent: 'dep_mon', image: "https://alvinrindra.github.io/assets/images/genai/mosaic.png" } },
-                { data: { id: 'prompt_eng', name: "Prompt Engineering", parent: 'genai' } },
-                { data: { id: 'promptflow', name: "prompflow", parent: 'prompt_eng', image: "https://alvinrindra.github.io/assets/images/genai/promptflow.png" } },
+                { data: { id: 'mcp', name: "MCP Server", parent: 'genai' } },
+                { data: { id: 'fastmcp', name: "FastMCP", parent: 'mcp', image: "https://alvinrindra.github.io/assets/images/genai/fastmcp.png" } },
                 // { data: { id: 'llm_deployment', name: "Deployment", parent: 'genai' } },
                 // { data: { id: 'ollama', name: "Ollama", parent: 'llm_deployment', image: "https://alvinrindra.github.io/assets/images/genai/ollama.png" } },
 
